@@ -1,0 +1,16 @@
+{
+    "name": "ticketmanagementtwig/solanke_aishat",
+    "description": "a twig ticket management webapp",
+    "type": "project",
+    "require": {
+        "twig/twig": "^3.21"
+    },
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Solanke Aishat",
+            "email": "aishatsolanke123@gmail.com"
+        }
+    ],
+    "minimum-stability": "stable"
+}

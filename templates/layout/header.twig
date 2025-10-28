@@ -1,0 +1,16 @@
+{# templates/layout/header.html.twig #}
+<header class="w-full bg-gradient-to-r from-green-400 to-emerald-600 text-white shadow-md">
+  <div class="max-w-[1440px] mx-auto px-4">
+    <nav class="flex items-center justify-between py-2 md:py-4">
+      <a href="/" class="flex items-center space-x-2 md:space-x-3">
+        <img src="/assets/images/ticket_management_app_logo_triangular_tickets-removebg-preview.svg" alt="TicketWeb logo" class="h-10 w-10 md:h-16 md:w-16" />
+        <span class="text-xl md:text-2xl font-semibold hidden md:inline">TicketMaster</span>
+      </a>
+
+      <div class="hidden md:flex items-center space-x-3">
+        <a href="/?page=login" class="px-4 py-2 rounded-lg border border-white text-white font-medium hover:bg-white hover:text-green-600 transition">Login</a>
+        <a href="/?page=signup" class="px-4 py-2 rounded-lg bg-white text-green-600 font-medium hover:bg-green-100 transition">Sign Up</a>
+      </div>
+    </nav>
+  </div>
+</header>

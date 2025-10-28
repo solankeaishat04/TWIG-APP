@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>{% block title %}Dashboard{% endblock %}</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    integrity="sha512-D8H2mwpJzZl+1Uo3u5aQYh4M4b7Z7c5j2LffG4uQ6fr91nx7g2clp2N0mzqJqsd6k3WhmcnDq5sbq6QmFj9l+g=="
+    crossorigin="anonymous"
+    referrerpolicy="no-referrer"
+  />
+</head>
+<body class="bg-gray-50 min-h-screen flex flex-col">
+
+  <div class="flex min-h-screen justify-center">
+    <div class="w-full max-w-[1440px] flex">
+
+      {# Include Sidebar once here #}
+      {% block sidebar %}
+        {% include "layout/sidebar.twig" %}
+      {% endblock %}
+
+      <div class="flex-1 flex flex-col w-full">
+
+        {# Topnav optional per page #}
+        {% block topnav %}{% endblock %}
+
+        <main class="flex-1 p-6">
+          {% block content %}{% endblock %}
+        </main>
+
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>

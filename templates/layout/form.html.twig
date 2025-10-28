@@ -1,0 +1,22 @@
+{% extends 'layout/app.html.twig' %}
+
+{% block title %}{{ is_edit ? 'Edit Ticket' : 'New Ticket' }}{% endblock %}
+
+{% block app_content %}
+  <div class="max-w-lg mx-auto bg-white p-6 rounded-xl shadow-md">
+    <h1 class="text-xl font-semibold mb-4">{{ is_edit ? 'Edit Ticket' : 'Create Ticket' }}</h1>
+
+    {{ form_start(form, {'attr': {'class': 'space-y-4'}}) }}
+      {{ form_row(form.title, {'attr': {'class': 'w-full border rounded px-3 py-2'}}) }}
+      {{ form_row(form.description, {'attr': {'class': 'w-full border rounded px-3 py-2'}}) }}
+      {{ form_row(form.status, {'attr': {'class': 'w-full border rounded px-3 py-2'}}) }}
+
+      <div class="flex justify-end gap-2">
+        <a href="{{ path('tickets') }}" class="px-4 py-2 bg-gray-200 rounded hover:bg-gray-300">Cancel</a>
+        <button class="px-4 py-2 bg-green-600 text-white rounded hover:bg-green-700">
+          Save
+        </button>
+      </div>
+    {{ form_end(form) }}
+  </div>
+{% endblock %}

@@ -1,0 +1,38 @@
+<link href="https://cdn.jsdelivr.net/npm/remixicon@2.5.0/fonts/remixicon.css" rel="stylesheet">
+
+<footer class="bg-gray-800 max-w-[1440px] mx-auto text-white pt-10 pb-6 mt-12 shadow-inner">
+  <div class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="mb-8 border-b border-gray-700 pb-8 text-center">
+      <h3 class="text-2xl font-bold mb-2 flex items-center justify-center">
+        <i class="ri-send-plane-fill text-emerald-400 mr-3"></i> Stay Updated
+      </h3>
+      <p class="text-gray-400 mb-4 max-w-lg mx-auto">
+        Subscribe to our newsletter for product updates, insights, and exclusive tips on ticket management.
+      </p>
+
+      <form class="flex flex-col sm:flex-row max-w-md mx-auto space-y-3 sm:space-y-0 sm:space-x-3">
+        <input
+          type="email"
+          placeholder="Enter your email address"
+          class="w-full sm:flex-1 p-3 rounded-lg text-gray-800 border-2 border-transparent focus:border-emerald-500 focus:outline-none transition-colors shadow-inner"
+          required
+        />
+        <button type="submit" class="bg-emerald-500 text-white font-semibold py-3 px-6 rounded-lg shadow-lg hover:bg-emerald-600 transition-colors">
+          Subscribe
+        </button>
+      </form>
+    </div>
+
+    <div class="flex flex-col md:flex-row justify-between items-center space-y-4 md:space-y-0 text-sm">
+      <p class="text-gray-400 flex items-center justify-center">
+        <i class="ri-copyright-line mr-1"></i>
+        {{ "now"|date("Y") }} <strong> Ticket Management App</strong>. All rights reserved.
+      </p>
+      <div class="flex space-x-4">
+        <a href="#" class="hover:text-emerald-400 transition-colors">Privacy Policy</a>
+        <a href="#" class="hover:text-emerald-400 transition-colors">Terms of Use</a>
+        <a href="#" class="hover:text-emerald-400 transition-colors">Support</a>
+      </div>
+    </div>
+  </div>
+</footer>
